@@ -441,5 +441,5 @@ Triển khai công khai không thuộc yêu cầu của phiên bản nộp bài 
 
 | Thành viên | Phần việc chính |
 | --- | --- |
-| **Đào Hương Giang** | Frontend, backend API và tích hợp frontend–API |
+| **Đào Hương Giang** | Frontend và tích hợp frontend–API |
 | **Đoàn Công Tân** | Thiết kế database, SQL functions/triggers và kết nối backend–database |
